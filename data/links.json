@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2026-12-31",
+  "items": [
+    {
+      "number": "02",
+      "title": "얼큰북엇국라면 + 열라면 18봉",
+      "desc": "G마켓 단독 쿠폰가 13,900원 · 무료배송",
+      "url": "https://link.gmarket.co.kr/gate/curator/mgXRbIuo",
+      "thumb": "assets/thumb-ramen.webp",
+      "thumbAlt": "얼큰북엇국라면과 열라면 18봉 세트",
+      "rel": "sponsored",
+      "keywords": ["라면", "북엇국라면", "열라면", "얼큰북엇국", "g마켓"]
+    },
+    {
+      "number": "01",
+      "title": "일월 원적외선 탄소매트 싱글",
+      "desc": "G마켓 1위 특가 28,570원 · 국산 본사직영",
+      "url": "https://blog.naver.com/sosoguny/224536213845",
+      "thumb": "assets/thumb-ilwol.webp",
+      "thumbAlt": "일월 원적외선 탄소매트 싱글",
+      "rel": "plain",
+      "keywords": ["매트", "탄소매트", "전기매트", "일월"]
+    },
+    {
+      "number": "00",
+      "title": "오늘의 최저가 생필품 60선",
+      "desc": "데일리픽 · 매일 아침 가격 자동 체크",
+      "url": "https://daily-picks-seven.vercel.app/",
+      "thumb": "assets/thumb-dailypicks.webp",
+      "thumbAlt": "데일리픽 장바구니 아이콘",
+      "rel": "plain",
+      "keywords": ["생필품", "데일리픽", "최저가", "로켓배송"]
+    }
+  ]
+}
