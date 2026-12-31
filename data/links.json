@@ -30,6 +30,167 @@
       "thumbAlt": "데일리픽 장바구니 아이콘",
       "rel": "plain",
       "keywords": ["생필품", "데일리픽", "최저가", "로켓배송"]
+    },
+    {
+      "number": "03",
+      "section": "지난 추천 모음",
+      "title": "쿠쿠 고메큐브 41L 미니 김치냉장고",
+      "desc": "네이버 블로그 · 1인 가구 구매 전 체크 포인트",
+      "url": "https://blog.naver.com/sosoguny/224534094589",
+      "thumb": "assets/thumb-kimchi.webp",
+      "thumbAlt": "쿠쿠 고메큐브 41L 미니 김치냉장고",
+      "rel": "plain",
+      "keywords": ["김치냉장고", "쿠쿠", "고메큐브", "미니김치냉장고", "1인가구"]
+    },
+    {
+      "number": "04",
+      "title": "락앤락 튼튼한 빨래건조대 블랙",
+      "desc": "네이버 블로그 · 29,710원 (2026-12-26 확인)",
+      "url": "https://blog.naver.com/sosoguny/224531355155",
+      "thumb": "assets/thumb-dryingrack.webp",
+      "thumbAlt": "락앤락 튼튼한 빨래건조대 블랙",
+      "rel": "plain",
+      "keywords": ["빨래건조대", "접이식빨래건조대", "락앤락", "건조대", "실내건조"]
+    },
+    {
+      "number": "05",
+      "title": "개별 스위치 4구 멀티탭 4종 비교",
+      "desc": "네이버 블로그 · 정격전류부터 보는 멀티탭 비교",
+      "url": "https://blog.naver.com/sosoguny/224529647061",
+      "thumb": "assets/thumb-multitap.webp",
+      "thumbAlt": "개별 스위치 4구 멀티탭 4종 비교",
+      "rel": "plain",
+      "keywords": ["멀티탭", "개별스위치", "4구멀티탭", "정격전류", "과부하차단"]
+    },
+    {
+      "number": "06",
+      "title": "선반형 스윙 트롤리 빨래바구니",
+      "desc": "네이버 블로그 · 리뷰 8만 개 선반형 트롤리 비교",
+      "url": "https://blog.naver.com/sosoguny/224522926208",
+      "thumb": "assets/thumb-basket.webp",
+      "thumbAlt": "선반형 스윙 트롤리 빨래바구니",
+      "rel": "plain",
+      "keywords": ["빨래바구니", "수납트롤리", "스윙트롤리", "세탁실수납", "트롤리"]
+    },
+    {
+      "number": "07",
+      "title": "충전식 손난로 — 애니클리어 HOT3",
+      "desc": "G마켓 큐레이터 · 5,000mAh 양면 발열 손난로",
+      "url": "https://link.gmarket.co.kr/gate/curator/S65QbIuo",
+      "thumb": "assets/thumb-handwarmer-hot3.webp",
+      "thumbAlt": "애니클리어 HOT3 충전식 손난로",
+      "rel": "sponsored",
+      "keywords": ["손난로", "충전식손난로", "애니클리어", "HOT3", "핫팩", "보조배터리"]
+    },
+    {
+      "number": "08",
+      "title": "충전식 손난로 — 스톤 LED",
+      "desc": "G마켓 큐레이터 · 10,000mAh LED 손난로",
+      "url": "https://link.gmarket.co.kr/gate/curator/T65QbIuo",
+      "thumb": "assets/thumb-handwarmer-stone.webp",
+      "thumbAlt": "스톤 LED 충전식 손난로",
+      "rel": "sponsored",
+      "keywords": ["손난로", "충전식손난로", "스톤", "LED손난로", "핫팩", "보조배터리"]
+    },
+    {
+      "number": "09",
+      "title": "해피데이 포켓 핫팩 100g 50개",
+      "desc": "G마켓 큐레이터 · 국내생산 포켓 핫팩 100g 50개",
+      "url": "https://link.gmarket.co.kr/gate/curator/g43QbIuo",
+      "thumb": "assets/thumb-hotpack.webp",
+      "thumbAlt": "해피데이 포켓 핫팩 100g 50개",
+      "rel": "sponsored",
+      "keywords": ["핫팩", "포켓핫팩", "해피데이", "손난로", "겨울필수템"]
+    },
+    {
+      "number": "10",
+      "title": "넥소버 3.5L 무드등 가습기",
+      "desc": "G마켓 큐레이터 · 3.5L 대용량 무드등 가습기",
+      "url": "https://link.gmarket.co.kr/gate/curator/Ye3QbIuo",
+      "thumb": "assets/thumb-humidifier-35l.webp",
+      "thumbAlt": "넥소버 3.5L 무드등 가습기",
+      "rel": "sponsored",
+      "keywords": ["가습기", "대용량가습기", "무드등가습기", "넥소버", "NXH-721"]
+    },
+    {
+      "number": "11",
+      "title": "넥소버 4.5L UV살균 가습기",
+      "desc": "G마켓 큐레이터 · 4.5L UV살균 가습기",
+      "url": "https://link.gmarket.co.kr/gate/curator/Ze3QbIuo",
+      "thumb": "assets/thumb-humidifier-45l.webp",
+      "thumbAlt": "넥소버 4.5L UV살균 가습기",
+      "rel": "sponsored",
+      "keywords": ["가습기", "UV살균", "대용량가습기", "넥소버", "NXH-819UV"]
+    },
+    {
+      "number": "12",
+      "title": "원프라임 미니 가습기 OP-608",
+      "desc": "G마켓 큐레이터 · 800ml 무선 미니 가습기",
+      "url": "https://link.gmarket.co.kr/gate/curator/Ne3QbIuo",
+      "thumb": "assets/thumb-humidifier-mini.webp",
+      "thumbAlt": "원프라임 미니 가습기 OP-608",
+      "rel": "sponsored",
+      "keywords": ["가습기", "미니가습기", "무선가습기", "원프라임", "OP-608"]
+    },
+    {
+      "number": "13",
+      "title": "HanilMedical 탄소 전기요",
+      "desc": "쿠팡 파트너스 · 리뷰 8만 개 탄소 전기요",
+      "url": "https://link.coupang.com/a/jrmykkREE8",
+      "thumb": "assets/thumb-electricblanket.webp",
+      "thumbAlt": "HanilMedical 탄소 전기요",
+      "rel": "sponsored",
+      "keywords": ["전기요", "탄소전기요", "전기매트", "한일의료기", "HanilMedical"]
+    },
+    {
+      "number": "14",
+      "title": "홈플래닛 무드등",
+      "desc": "쿠팡 파트너스 · LED 수면 무드등",
+      "url": "https://link.coupang.com/a/jsMwRIa65k",
+      "thumb": "assets/thumb-moodlight.webp",
+      "thumbAlt": "홈플래닛 무드등",
+      "rel": "sponsored",
+      "keywords": ["무드등", "수면등", "홈플래닛", "조명"]
+    },
+    {
+      "number": "15",
+      "title": "제스파 온열 찜질기",
+      "desc": "쿠팡 파트너스 · 국내제조 온열 찜질기 SHP6751",
+      "url": "https://link.coupang.com/a/jsMydekB52",
+      "thumb": "assets/thumb-zespa.webp",
+      "thumbAlt": "제스파 온열 찜질기",
+      "rel": "sponsored",
+      "keywords": ["찜질기", "온열찜질기", "제스파", "SHP6751", "온찜질"]
+    },
+    {
+      "number": "16",
+      "title": "만렙 3in1 무선충전기",
+      "desc": "쿠팡 파트너스 · 맥세이프 3in1 무선충전기",
+      "url": "https://link.coupang.com/a/jsMzF5hmay",
+      "thumb": "assets/thumb-manlab.webp",
+      "thumbAlt": "만렙 3in1 무선충전기",
+      "rel": "sponsored",
+      "keywords": ["무선충전기", "3in1", "맥세이프", "만렙", "충전기"]
+    },
+    {
+      "number": "17",
+      "title": "앤커 사운드코어3 스피커",
+      "desc": "쿠팡 파트너스 · 사운드코어3 블루투스 스피커",
+      "url": "https://link.coupang.com/a/jsMA361h24",
+      "thumb": "assets/thumb-anker.webp",
+      "thumbAlt": "앤커 사운드코어3 스피커",
+      "rel": "sponsored",
+      "keywords": ["스피커", "블루투스스피커", "앤커", "사운드코어3", "A3117"]
+    },
+    {
+      "number": "18",
+      "title": "온풍기 / 컨벡터 히터",
+      "desc": "쿠팡 파트너스 · 홈플래닛 PTC 타워 온풍기",
+      "url": "https://link.coupang.com/a/jojuDd5MDA",
+      "thumb": "assets/thumb-heater.webp",
+      "thumbAlt": "홈플래닛 PTC 타워 온풍기",
+      "rel": "sponsored",
+      "keywords": ["히터", "온풍기", "컨벡터", "전기히터", "홈플래닛", "겨울가전"]
     }
   ]
 }

@@ -12,6 +12,7 @@
 
   var state = [];          // [{ el, item, hay }]
   var numberSet = {};      // { 0: true, 1: true, 2: true }
+  var groups = [];         // [{ el, items }] — section 라벨(예: 지난 추천 모음)과 그 아래 카드들
 
   function norm(s) {
     return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ' ').trim();
@@ -133,6 +134,12 @@
       }
     });
 
+    // 구역 라벨은 그 아래 카드가 하나라도 보일 때만 표시
+    groups.forEach(function (g) {
+      var any = g.items.some(function (entry) { return !entry.el.hidden; });
+      g.el.hidden = !any;
+    });
+
     clearBtn.hidden = query.length === 0;
     emptyEl.hidden = !(tokens.length > 0 && visible === 0);
 
@@ -157,10 +164,23 @@
     var items = (data && data.items) || [];
     listEl.innerHTML = '';
     state = [];
+    groups = [];
 
     var numbers = {};
+    var currentGroup = null;
     items.forEach(function (item) {
-      state.push(buildCard(item));
+      if (item.section) {
+        var label = document.createElement('li');
+        label.className = 'section-label';
+        label.setAttribute('role', 'presentation');
+        label.textContent = item.section;
+        listEl.appendChild(label);
+        currentGroup = { el: label, items: [] };
+        groups.push(currentGroup);
+      }
+      var entry = buildCard(item);
+      state.push(entry);
+      if (currentGroup) currentGroup.items.push(entry);
       numbers[parseInt(item.number, 10)] = true;
     });
     numberSet = numbers;
