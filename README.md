@@ -13,7 +13,7 @@
 | `styles.css` | 모바일 퍼스트 스타일 (좁은 화면 320~, 데스크톱 640px+ 에서는 가운데 520px 카드) |
 | `app.js` | `data/links.json`을 읽어 카드 렌더, 번호·상품명 실시간 검색·하이라이트, `?q=` 주소 반영 |
 | `data/links.json` | **링크 카드 데이터** — 항목을 추가·수정할 때 이 파일만 고치면 됩니다 |
-| `assets/` | 원형 썸네일 20종(webp 240×240), OG 커버(1200×630), 앱 아이콘(180·64) |
+| `assets/` | 프로필 이미지 `profile-sosoham.webp`(320×320, 빨간 모자 소소햄), 원형 썸네일 20종(webp 240×240), OG 커버(1200×630), 앱 아이콘(180·64) |
 | `vercel.json` | 정적 파일 Cache-Control (index·data·app.js·styles.css 재검증) |
 | `robots.txt` · `sitemap.xml` | 검색엔진 기본 |
 | `version.json` | 화면 버전 |
