@@ -2,6 +2,22 @@
   "updatedAt": "2026-12-31",
   "items": [
     {
+      "number": "19",
+      "title": "히트키퍼 프리미엄 문풍지 20m",
+      "desc": "19,900원 · 창문 외풍 차단 대용량",
+      "url": "https://link.coupang.com/a/jVOeSnD5tA",
+      "thumb": "assets/thumb-munpoongji.webp",
+      "thumbAlt": "히트키퍼 프리미엄 문풍지 20m",
+      "rel": "sponsored",
+      "keywords": [
+        "문풍지",
+        "외풍",
+        "바람막이",
+        "히트키퍼",
+        "19"
+      ]
+    },
+    {
       "number": "02",
       "title": "홈리아 로봇청소기 HA-X520WDS",
       "desc": "259,900원 · 자동 먼지비움 (물걸레 직접 세척 체크)",
@@ -9,7 +25,15 @@
       "thumb": "assets/thumb-homria.webp",
       "thumbAlt": "홈리아 로봇청소기 HA-X520WDS",
       "rel": "sponsored",
-      "keywords": ["홈리아", "로봇청소기", "HA-X520WDS", "먼지비움", "청소기", "가전", "02"]
+      "keywords": [
+        "홈리아",
+        "로봇청소기",
+        "HA-X520WDS",
+        "먼지비움",
+        "청소기",
+        "가전",
+        "02"
+      ]
     },
     {
       "number": "01",
@@ -19,7 +43,12 @@
       "thumb": "assets/thumb-ilwol.webp",
       "thumbAlt": "일월 원적외선 탄소매트 싱글",
       "rel": "plain",
-      "keywords": ["매트", "탄소매트", "전기매트", "일월"]
+      "keywords": [
+        "매트",
+        "탄소매트",
+        "전기매트",
+        "일월"
+      ]
     },
     {
       "number": "00",
@@ -29,7 +58,12 @@
       "thumb": "assets/thumb-dailypicks.webp",
       "thumbAlt": "데일리픽 장바구니 아이콘",
       "rel": "plain",
-      "keywords": ["생필품", "데일리픽", "최저가", "로켓배송"]
+      "keywords": [
+        "생필품",
+        "데일리픽",
+        "최저가",
+        "로켓배송"
+      ]
     },
     {
       "number": "03",
@@ -40,7 +74,13 @@
       "thumb": "assets/thumb-kimchi.webp",
       "thumbAlt": "쿠쿠 고메큐브 41L 미니 김치냉장고",
       "rel": "plain",
-      "keywords": ["김치냉장고", "쿠쿠", "고메큐브", "미니김치냉장고", "1인가구"]
+      "keywords": [
+        "김치냉장고",
+        "쿠쿠",
+        "고메큐브",
+        "미니김치냉장고",
+        "1인가구"
+      ]
     },
     {
       "number": "04",
@@ -50,7 +90,13 @@
       "thumb": "assets/thumb-dryingrack.webp",
       "thumbAlt": "락앤락 튼튼한 빨래건조대 블랙",
       "rel": "plain",
-      "keywords": ["빨래건조대", "접이식빨래건조대", "락앤락", "건조대", "실내건조"]
+      "keywords": [
+        "빨래건조대",
+        "접이식빨래건조대",
+        "락앤락",
+        "건조대",
+        "실내건조"
+      ]
     },
     {
       "number": "05",
@@ -60,7 +106,13 @@
       "thumb": "assets/thumb-multitap.webp",
       "thumbAlt": "개별 스위치 4구 멀티탭 4종 비교",
       "rel": "plain",
-      "keywords": ["멀티탭", "개별스위치", "4구멀티탭", "정격전류", "과부하차단"]
+      "keywords": [
+        "멀티탭",
+        "개별스위치",
+        "4구멀티탭",
+        "정격전류",
+        "과부하차단"
+      ]
     },
     {
       "number": "06",
@@ -70,7 +122,13 @@
       "thumb": "assets/thumb-basket.webp",
       "thumbAlt": "선반형 스윙 트롤리 빨래바구니",
       "rel": "plain",
-      "keywords": ["빨래바구니", "수납트롤리", "스윙트롤리", "세탁실수납", "트롤리"]
+      "keywords": [
+        "빨래바구니",
+        "수납트롤리",
+        "스윙트롤리",
+        "세탁실수납",
+        "트롤리"
+      ]
     },
     {
       "number": "07",
@@ -80,7 +138,14 @@
       "thumb": "assets/thumb-handwarmer-hot3.webp",
       "thumbAlt": "애니클리어 HOT3 충전식 손난로",
       "rel": "sponsored",
-      "keywords": ["손난로", "충전식손난로", "애니클리어", "HOT3", "핫팩", "보조배터리"]
+      "keywords": [
+        "손난로",
+        "충전식손난로",
+        "애니클리어",
+        "HOT3",
+        "핫팩",
+        "보조배터리"
+      ]
     },
     {
       "number": "08",
@@ -90,7 +155,14 @@
       "thumb": "assets/thumb-handwarmer-stone.webp",
       "thumbAlt": "스톤 LED 충전식 손난로",
       "rel": "sponsored",
-      "keywords": ["손난로", "충전식손난로", "스톤", "LED손난로", "핫팩", "보조배터리"]
+      "keywords": [
+        "손난로",
+        "충전식손난로",
+        "스톤",
+        "LED손난로",
+        "핫팩",
+        "보조배터리"
+      ]
     },
     {
       "number": "09",
@@ -100,7 +172,13 @@
       "thumb": "assets/thumb-hotpack.webp",
       "thumbAlt": "해피데이 포켓 핫팩 100g 50개",
       "rel": "sponsored",
-      "keywords": ["핫팩", "포켓핫팩", "해피데이", "손난로", "겨울필수템"]
+      "keywords": [
+        "핫팩",
+        "포켓핫팩",
+        "해피데이",
+        "손난로",
+        "겨울필수템"
+      ]
     },
     {
       "number": "10",
@@ -110,7 +188,13 @@
       "thumb": "assets/thumb-humidifier-35l.webp",
       "thumbAlt": "넥소버 3.5L 무드등 가습기",
       "rel": "sponsored",
-      "keywords": ["가습기", "대용량가습기", "무드등가습기", "넥소버", "NXH-721"]
+      "keywords": [
+        "가습기",
+        "대용량가습기",
+        "무드등가습기",
+        "넥소버",
+        "NXH-721"
+      ]
     },
     {
       "number": "11",
@@ -120,7 +204,13 @@
       "thumb": "assets/thumb-humidifier-45l.webp",
       "thumbAlt": "넥소버 4.5L UV살균 가습기",
       "rel": "sponsored",
-      "keywords": ["가습기", "UV살균", "대용량가습기", "넥소버", "NXH-819UV"]
+      "keywords": [
+        "가습기",
+        "UV살균",
+        "대용량가습기",
+        "넥소버",
+        "NXH-819UV"
+      ]
     },
     {
       "number": "12",
@@ -130,7 +220,13 @@
       "thumb": "assets/thumb-humidifier-mini.webp",
       "thumbAlt": "원프라임 미니 가습기 OP-608",
       "rel": "sponsored",
-      "keywords": ["가습기", "미니가습기", "무선가습기", "원프라임", "OP-608"]
+      "keywords": [
+        "가습기",
+        "미니가습기",
+        "무선가습기",
+        "원프라임",
+        "OP-608"
+      ]
     },
     {
       "number": "13",
@@ -140,7 +236,13 @@
       "thumb": "assets/thumb-electricblanket.webp",
       "thumbAlt": "HanilMedical 탄소 전기요",
       "rel": "sponsored",
-      "keywords": ["전기요", "탄소전기요", "전기매트", "한일의료기", "HanilMedical"]
+      "keywords": [
+        "전기요",
+        "탄소전기요",
+        "전기매트",
+        "한일의료기",
+        "HanilMedical"
+      ]
     },
     {
       "number": "14",
@@ -150,7 +252,12 @@
       "thumb": "assets/thumb-moodlight.webp",
       "thumbAlt": "홈플래닛 무드등",
       "rel": "sponsored",
-      "keywords": ["무드등", "수면등", "홈플래닛", "조명"]
+      "keywords": [
+        "무드등",
+        "수면등",
+        "홈플래닛",
+        "조명"
+      ]
     },
     {
       "number": "15",
@@ -160,7 +267,13 @@
       "thumb": "assets/thumb-zespa.webp",
       "thumbAlt": "제스파 온열 찜질기",
       "rel": "sponsored",
-      "keywords": ["찜질기", "온열찜질기", "제스파", "SHP6751", "온찜질"]
+      "keywords": [
+        "찜질기",
+        "온열찜질기",
+        "제스파",
+        "SHP6751",
+        "온찜질"
+      ]
     },
     {
       "number": "16",
@@ -170,7 +283,13 @@
       "thumb": "assets/thumb-manlab.webp",
       "thumbAlt": "만렙 3in1 무선충전기",
       "rel": "sponsored",
-      "keywords": ["무선충전기", "3in1", "맥세이프", "만렙", "충전기"]
+      "keywords": [
+        "무선충전기",
+        "3in1",
+        "맥세이프",
+        "만렙",
+        "충전기"
+      ]
     },
     {
       "number": "17",
@@ -180,7 +299,13 @@
       "thumb": "assets/thumb-anker.webp",
       "thumbAlt": "앤커 사운드코어3 스피커",
       "rel": "sponsored",
-      "keywords": ["스피커", "블루투스스피커", "앤커", "사운드코어3", "A3117"]
+      "keywords": [
+        "스피커",
+        "블루투스스피커",
+        "앤커",
+        "사운드코어3",
+        "A3117"
+      ]
     },
     {
       "number": "18",
@@ -190,7 +315,14 @@
       "thumb": "assets/thumb-heater.webp",
       "thumbAlt": "홈플래닛 PTC 타워 온풍기",
       "rel": "sponsored",
-      "keywords": ["히터", "온풍기", "컨벡터", "전기히터", "홈플래닛", "겨울가전"]
+      "keywords": [
+        "히터",
+        "온풍기",
+        "컨벡터",
+        "전기히터",
+        "홈플래닛",
+        "겨울가전"
+      ]
     }
   ]
 }
