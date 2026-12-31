@@ -18,6 +18,8 @@
   }
 
   function highlight(el, text, tokens) {
+    // 다시 그리기 전에 이전 하이라이트를 비운다(중복 방지)
+    el.textContent = '';
     // 토큰이 없으면 통째로 텍스트 노드
     if (!tokens.length) { el.textContent = text; return; }
     var lower = text.toLowerCase();
